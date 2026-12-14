@@ -11,6 +11,11 @@ Salidas:
 """
 
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from datos_ani import REGISTROS
+
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
@@ -431,9 +436,11 @@ for i in range(N_FILAS):
                    f'IF($H{f}>=60,"Prioridad 2 — Plan de fortalecimiento",'
                    f'IF($H{f}>=45,"Prioridad 3 — Mejora incremental","Prioridad 4 — Seguimiento"))))'))
     ws.cell(row=f, column=11,
-            value=(f'=IF(OR($C{f}="",$E{f}=""),"",IF(AND($C{f}>=60,$E{f}>=60),"Quick win — fortalecer primero",'
+            value=(f'=IF(OR($C{f}="",$E{f}="",$F{f}=""),"",'
+                   f'IF($F{f}>=70,"Consolidación — brechas puntuales",'
+                   f'IF(AND($C{f}>=60,$E{f}>=60),"Quick win — fortalecer primero",'
                    f'IF(AND($C{f}>=60,$E{f}<60),"Proyecto estratégico",'
-                   f'IF(AND($C{f}<60,$E{f}>=60),"Mejora táctica","Monitoreo"))))'))
+                   f'IF(AND($C{f}<60,$E{f}>=60),"Mejora táctica","Monitoreo")))))'))
     for col in (6, 7, 8, 9):
         cel = ws.cell(row=f, column=col)
         cel.alignment = Alignment(horizontal="center", vertical="center")
@@ -608,6 +615,80 @@ wb.properties.subject = "Metodología de diagnóstico de registros administrativ
 wb.properties.creator = "Análisis de información — Sistema Estadístico Nacional"
 wb.properties.description = ("Aplicación de la Metodología de Diagnóstico de Registros Administrativos "
                              "para su aprovechamiento estadístico (DANE, 2018).")
+
+# --------------------------------------------------------- datos pre-cargados ---
+def cargar_datos():
+    """Vuelca el dataset ANI sobre las hojas 1 a 5."""
+    inv = wb["1_Inventario"]
+    cond = wb["2_Condiciones"]
+    cal = wb["3_Calidad"]
+    pri = wb["4_Priorizacion"]
+    plan = wb["5_Plan_Mejora"]
+
+    fila_plan = PRIMERA
+    for i, r in enumerate(REGISTROS):
+        f = PRIMERA + i
+        # --- inventario ---
+        inv.cell(row=f, column=1, value=r["id"])
+        vals = [r["nombre"], "Agencia Nacional de Infraestructura — ANI", r["dependencia"],
+                r["proceso"], r["objetivo"], r["norma"], r["unidad"], r["variables"],
+                r["periodicidad"], r["cobertura"], r["instrumento"], r["sistema"],
+                r["uso_actual"], r["tema"], r["uso_potencial"], r["demanda_txt"],
+                r["responsable"], r["observaciones"]]
+        for j, v in enumerate(vals, start=2):
+            c = inv.cell(row=f, column=j, value=v)
+            c.font = Font(name=FUENTE, size=9)
+            c.alignment = Alignment(vertical="top", wrap_text=True,
+                                    horizontal="center" if j in (10, 11, 14) else "left")
+        # --- condiciones ---
+        cond.cell(row=f, column=1, value=r["id"])
+        for j, v in enumerate(r["condiciones"], start=3):
+            c = cond.cell(row=f, column=j, value=v)
+            c.alignment = Alignment(horizontal="center", vertical="center")
+            c.font = Font(name=FUENTE, size=10)
+        # --- calidad ---
+        cal.cell(row=f, column=1, value=r["id"])
+        for j, v in enumerate(r["atributos"], start=3):
+            c = cal.cell(row=f, column=j, value=v)
+            c.alignment = Alignment(horizontal="center", vertical="center")
+            c.font = Font(name=FUENTE, size=10)
+        c = cal.cell(row=f, column=12, value=r["just_calidad"])
+        c.alignment = Alignment(vertical="top", wrap_text=True)
+        c.font = Font(name=FUENTE, size=8)
+        cal.row_dimensions[f].height = 62
+        # --- priorización ---
+        pri.cell(row=f, column=1, value=r["id"])
+        for j, k in ((3, "sc_potencial"), (4, "sc_demanda"), (5, "sc_factibilidad")):
+            c = pri.cell(row=f, column=j, value=r[k])
+            c.alignment = Alignment(horizontal="center", vertical="center")
+            c.font = Font(name=FUENTE, size=10)
+        c = pri.cell(row=f, column=12, value=r["just_prioridad"])
+        c.alignment = Alignment(vertical="top", wrap_text=True)
+        c.font = Font(name=FUENTE, size=8)
+        pri.row_dimensions[f].height = 46
+        # --- plan de mejora ---
+        for k, a in enumerate(r["acciones"], start=1):
+            plan.cell(row=fila_plan, column=1, value=r["id"])
+            plan.cell(row=fila_plan, column=2, value=r["nombre"])
+            plan.cell(row=fila_plan, column=3, value=k)
+            for col, key in ((4, "hallazgo"), (5, "ref"), (6, "accion"), (7, "producto"),
+                             (8, "resp"), (11, "recursos"), (12, "indicador"),
+                             (13, "evidencia"), (14, "estado")):
+                plan.cell(row=fila_plan, column=col, value=a[key])
+            import datetime as _dt
+            for col, key in ((9, "ini"), (10, "fin")):
+                y, m, d = map(int, a[key].split("-"))
+                plan.cell(row=fila_plan, column=col, value=_dt.date(y, m, d))
+            for col in range(1, 15):
+                cel = plan.cell(row=fila_plan, column=col)
+                cel.font = Font(name=FUENTE, size=8.5)
+                cel.alignment = Alignment(vertical="top", wrap_text=True,
+                                          horizontal="center" if col in (1, 3, 9, 10, 14) else "left")
+            plan.row_dimensions[fila_plan].height = 48
+            fila_plan += 1
+    return fila_plan - 1
+
+ultima_plan = cargar_datos()
 
 # ------------------------------------------------- hoja 7: diccionario de campos
 ws = wb.create_sheet("7_Diccionario")

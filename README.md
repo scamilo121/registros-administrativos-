@@ -6,6 +6,7 @@ priorización de los registros que deben ser fortalecidos.
 
 **Archivo principal:** `matriz/2026_09_22_inventario_registros_administrativos_misionales.xlsx`
 **Metodología aplicada:** `docs/metodologia_aplicada.md`
+**Informe de diagnóstico (ANI):** `docs/informe_diagnostico_ANI.md`
 **Generador reproducible:** `scripts/build_matriz.py` (`python3 scripts/build_matriz.py`)
 
 ## Marco de referencia
@@ -54,10 +55,37 @@ Información Estadística en el marco de MIPG.
 - Índice de Calidad (0-100): ≥ 70 apto · 40–69,9 requiere mejoras · < 40 no apto.
 - Índice de Priorización (0-100): ≥ 75 P1 · 60–74,9 P2 · 45–59,9 P3 · < 45 P4.
 
+## Estado del diligenciamiento
+
+La matriz está **pre-diligenciada con 12 registros administrativos misionales de la Agencia
+Nacional de Infraestructura (ANI)**, caracterizados y diagnosticados con evidencia documental
+pública (fichas metodológicas y manuales de la OETR, informes de difusión y de rendición de
+cuentas) y con 30 acciones de fortalecimiento formuladas.
+
+- Informe de diagnóstico: `docs/informe_diagnostico_ANI.md`
+- Dataset editable: `scripts/datos_ani.py`
+
+Las valoraciones son un **borrador técnico de experto** y deben validarse contra la
+documentación interna de cada área responsable (Anexo A del DANE). El nivel de certeza de cada
+registro está declarado en la columna «Observaciones del analista» de `1_Inventario`.
+
+### Resultado de conjunto
+
+| Indicador | Valor |
+|---|---|
+| Registros inventariados | 12 |
+| Cumplimiento promedio de condiciones mínimas | 61,5 % |
+| Índice de Calidad Estadística promedio | 57,5 / 100 |
+| Aptos para uso estadístico | 3 (RA-01, RA-03, RA-04) |
+| Requieren mejoras | 8 |
+| No aptos | 1 (RA-11) |
+| Prioridad 1 | RA-02, RA-05, RA-09 |
+
 ## Nota sobre archivos fuente
 
-El repositorio se recibió solo con el `README.md`; el Excel original
+El repositorio se recibió solo con el `README.md`: el Excel original
 «2026 09 22 inventario de registros administrativos misionales» y la presentación de la
-metodología no estaban incluidos. Este libro reproduce la estructura metodológica para que el
-diligenciamiento se haga sobre un instrumento controlado; cuando se adjunten los archivos
-originales, el contenido se mapea sobre sus hojas y columnas exactas.
+metodología **no están en el repositorio** (verificado en `main`, todas las ramas, tags y
+releases). Este libro reproduce la estructura metodológica del DANE para que el diligenciamiento
+se haga sobre un instrumento controlado; cuando se adjunten los archivos originales, el contenido
+se mapea sobre sus hojas y columnas exactas y se conserva el diagnóstico ya producido.
