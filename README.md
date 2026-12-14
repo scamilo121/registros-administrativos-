@@ -1,91 +1,65 @@
-# Inventario y diagnóstico de registros administrativos misionales — 2026
+# Inventario, diagnóstico y fortalecimiento de registros administrativos misionales — ANI
 
-Instrumento para diligenciar el inventario de registros administrativos misionales de la entidad
-y producir, sobre la misma matriz, el diagnóstico de aprovechamiento estadístico y la
-priorización de los registros que deben ser fortalecidos.
+Diligenciamiento de la matriz institucional **«2026 09 22 Inventario de registros administrativos misionales»**
+de la Agencia Nacional de Infraestructura, con el diagnóstico técnico y la priorización para fortalecimiento.
 
-**Archivo principal:** `matriz/2026_09_22_inventario_registros_administrativos_misionales.xlsx`
-**Metodología aplicada:** `docs/metodologia_aplicada.md`
-**Informe de diagnóstico (ANI):** `docs/informe_diagnostico_ANI.md`
-**Generador reproducible:** `scripts/build_matriz.py` (`python3 scripts/build_matriz.py`)
-
-## Marco de referencia
-
-Metodología de Diagnóstico de los Registros Administrativos para su aprovechamiento estadístico
-(DANE – DIRPEN, julio de 2018), Lineamientos para el proceso estadístico en el Sistema
-Estadístico Nacional v2.0 (DSO-020-LIN-04) y criterios de la Política de Gestión de la
-Información Estadística en el marco de MIPG.
-
-## Estructura del libro
-
-| Hoja | Contenido | Qué se diligencia |
-|---|---|---|
-| `0_Instrucciones` | Rutas metodológicas, escalas, reglas y nomenclatura | Solo lectura |
-| `1_Inventario` | Etapa 1: identificación de necesidades y caracterización general (19 campos) | Una fila por registro |
-| `2_Condiciones` | Etapa 2: 13 condiciones técnicas mínimas (1/0) + % automático | Columnas C a O |
-| `3_Calidad` | Etapa 2: 7 atributos de calidad (0-3) + índice automático | Columnas C a I |
-| `4_Priorizacion` | Etapa 3: potencial, demanda, factibilidad + IP, ranking y cuadrante | Columnas C, D, E y L |
-| `5_Plan_Mejora` | Etapa 3: plan de mejoramiento, una fila por hallazgo (60 filas) | Todas |
-| `6_Resumen` | Tablero de resultados y top 10 priorizados | Automático |
-| `7_Diccionario` | Definición, dominio y fuente de verificación de cada campo | Solo lectura |
-
-## Cómo diligenciarlo
-
-1. Registre cada registro administrativo misional en `1_Inventario` (ID `RA-01` en adelante).
-   El nombre se replica automáticamente en las hojas 2, 3 y 4: no digite nombres allí.
-2. Para cada registro, acopie la evidencia (Anexo A del DANE) y valore las 13 condiciones en
-   `2_Condiciones`. Sin evidencia, la valoración es 0.
-3. Valore los siete atributos de calidad en `3_Calidad` con la escala 0–3 y justifique el
-   puntaje en la columna `L`.
-4. En `4_Priorizacion` asigne potencial, demanda y factibilidad (enteros 0–100) y redacte la
-   justificación. El índice, el ranking, la prioridad y el cuadrante se calculan solos.
-5. Formule en `5_Plan_Mejora` una acción por hallazgo, con producto verificable, responsable,
-   fechas, recurso e indicador.
-6. Revise `6_Resumen` para el tablero y el top 10.
-
-> Regla de oro: un diagnóstico sin evidencia verificable no es un diagnóstico, es una opinión.
-> Cada valoración debe poder rastrearse a un documento, un aplicativo o una prueba sobre la base
-> de datos.
-
-## Escalas y umbrales
-
-- Condiciones mínimas: `1` cumple con evidencia / `0` no cumple o sin evidencia.
-- Atributos de calidad: `0` no cumple · `1` parcial sin documentar · `2` cumple con vacíos ·
-  `3` cumple plenamente documentado.
-- Índice de Calidad (0-100): ≥ 70 apto · 40–69,9 requiere mejoras · < 40 no apto.
-- Índice de Priorización (0-100): ≥ 75 P1 · 60–74,9 P2 · 45–59,9 P3 · < 45 P4.
-
-## Estado del diligenciamiento
-
-La matriz está **pre-diligenciada con 12 registros administrativos misionales de la Agencia
-Nacional de Infraestructura (ANI)**, caracterizados y diagnosticados con evidencia documental
-pública (fichas metodológicas y manuales de la OETR, informes de difusión y de rendición de
-cuentas) y con 30 acciones de fortalecimiento formuladas.
-
-- Informe de diagnóstico: `docs/informe_diagnostico_ANI.md`
-- Dataset editable: `scripts/datos_ani.py`
-
-Las valoraciones son un **borrador técnico de experto** y deben validarse contra la
-documentación interna de cada área responsable (Anexo A del DANE). El nivel de certeza de cada
-registro está declarado en la columna «Observaciones del analista» de `1_Inventario`.
-
-### Resultado de conjunto
-
-| Indicador | Valor |
+| Archivo | Qué contiene |
 |---|---|
-| Registros inventariados | 12 |
-| Cumplimiento promedio de condiciones mínimas | 61,5 % |
-| Índice de Calidad Estadística promedio | 57,5 / 100 |
-| Aptos para uso estadístico | 3 (RA-01, RA-03, RA-04) |
-| Requieren mejoras | 8 |
-| No aptos | 1 (RA-11) |
-| Prioridad 1 | RA-02, RA-05, RA-09 |
+| `entregables/2026_11_Inventario_Diagnostico_Fortalecimiento_RA_ANI_diligenciado.xlsx` | **Entregable principal**: libro de 9 hojas con inventario normalizado, caracterización C18-C40, diagnóstico técnico, priorización, plan de mejora y anexos narrativos |
+| `docs/informe_diligenciamiento_ANI.md` | Informe ejecutivo: estado del inventario, hallazgos, resultados y acciones transversales |
+| `docs/metodologia_aplicada.md` | Correspondencia entre la metodología DANE y las hojas del libro |
+| `2026 09 22 Inventario de registros administrativos misionales.xlsx` | Matriz institucional original (fuente) |
+| `2026 11 24 Presentación Invent, Diagnós y fortalec RA.pptx` | Presentación de la metodología (11 pasos, 3 fases) |
+| `datos/inventario_extraido.json` | Extracción estructurada de las 332 filas de la matriz original |
+| `scripts/datos_inventario_ani.py` | Diligenciamiento experto: 49 registros caracterizados, diagnosticados y priorizados |
+| `scripts/build_entregable_ani.py` | Generador reproducible del entregable |
 
-## Nota sobre archivos fuente
+## Resultado en una línea
 
-El repositorio se recibió solo con el `README.md`: el Excel original
-«2026 09 22 inventario de registros administrativos misionales» y la presentación de la
-metodología **no están en el repositorio** (verificado en `main`, todas las ramas, tags y
-releases). Este libro reproduce la estructura metodológica del DANE para que el diligenciamiento
-se haga sobre un instrumento controlado; cuando se adjunten los archivos originales, el contenido
-se mapea sobre sus hojas y columnas exactas y se conserva el diagnóstico ya producido.
+De **332 documentos revisados**, **158 son registros administrativos** y solo **58 tienen caracterización completa**:
+la mitad del inventario está identificado pero no descrito. Se priorizaron y diagnosticaron **49 registros**, con
+**18 en condiciones de uso ALTO**, 27 MEDIO y 4 BAJO, y **25 acciones de fortalecimiento** formuladas.
+
+## Metodología
+
+«Inventario, diagnóstico y fortalecimiento de los registros administrativos misionales de la ANI» (noviembre de
+2026): ruta de 11 pasos en tres fases (alistamiento e identificación · diagnóstico técnico · fortalecimiento y
+seguimiento), construida sobre la Metodología de Diagnóstico de los Registros Administrativos del DANE (DIRPEN, 2018).
+
+- **13 condiciones técnicas mínimas** del DANE, valoradas 1/0 con regla estricta: sin evidencia documentada, la
+  valoración es 0.
+- **Criterios de potencial**: ODS, política pública intersectorial o territorial, e indicadores o agregados
+  macroeconómicos.
+- **Indicadores de calidad**: completitud, cobertura, consistencia y coherencia, con escala Excelente ≥95 %,
+  Buena 85-94 %, Aceptable 75-84 %, Deficiente <75 %.
+- **Índice de priorización**: `IP = 0,40 · potencial + 0,20 · demanda + 0,20 · factibilidad + 0,20 · (100 − IC)`.
+  Umbrales: P1 ≥ 74 · P2 66-73,9 · P3 58-65,9 · P4 < 58.
+
+## Estructura del entregable
+
+| Hoja | Contenido |
+|---|---|
+| `0_Resumen` | KPIs del inventario, del diagnóstico y hallazgos principales |
+| `1_Inventario_normalizado` | 332 filas auditadas, con el «#» original como llave y categorías normalizadas |
+| `2_Caracterizacion` | Campos C18 a C40 diligenciados para los 49 registros priorizados |
+| `3_Diagnostico_tecnico` | 13 condiciones DANE + indicadores de calidad + potencial + condiciones de uso |
+| `4_Priorizacion` | Índice de priorización, ranking, nivel y tipo de intervención |
+| `5_Plan_mejora` | 25 acciones con producto, responsable, plazo, recurso e indicador |
+| `6_Plan_trabajo_2027` | Los 11 pasos de la metodología con fechas y responsables |
+| `7_Diccionario` | Diccionario de los campos C1 a C40 con dominio admitido |
+| `8_Anexos_diagnostico` | Diagnóstico narrativo por registro: caracterización, fortalezas, oportunidades, conclusión y recomendaciones |
+
+## Cómo regenerar
+
+```bash
+python3 scripts/build_entregable_ani.py
+```
+
+Para ajustar valoraciones, edite `scripts/datos_inventario_ani.py` (diccionario `RA` y `RA_BREVES`) y vuelva a
+ejecutar el generador. El índice de priorización y el ranking se recalculan dentro del archivo.
+
+## Advertencia de alcance
+
+Las valoraciones son un **borrador técnico de experto** sustentado en la matriz institucional y en documentación
+pública de la ANI. Deben validarse con el área responsable de cada registro (Anexo A del DANE) y complementarse con
+la ficha de revisión de calidad sobre las bases de datos reales antes de su formalización.
