@@ -1,0 +1,443 @@
+{
+ "3": {
+  "ic": 76.2,
+  "ip": 79.8,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 4,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "4": {
+  "ic": 82.5,
+  "ip": 78.5,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 7,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Consolidación"
+ },
+ "6": {
+  "ic": 78.8,
+  "ip": 77.4,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 13,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "9": {
+  "ic": 78.8,
+  "ip": 79.2,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 6,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "10": {
+  "ic": 82.5,
+  "ip": 78.5,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 8,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Consolidación"
+ },
+ "12": {
+  "ic": 82.5,
+  "ip": 58.6,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 48,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Consolidación"
+ },
+ "13": {
+  "ic": 82.5,
+  "ip": 58.6,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 49,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Consolidación"
+ },
+ "16": {
+  "ic": 82.5,
+  "ip": 60.6,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 42,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Consolidación"
+ },
+ "18": {
+  "ic": 82.5,
+  "ip": 60.6,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 43,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Consolidación"
+ },
+ "20": {
+  "ic": 82.5,
+  "ip": 73.9,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 21,
+  "prio": "Prioridad 2 - Plan de fortalecimiento",
+  "interv": "Consolidación"
+ },
+ "24": {
+  "ic": 85.0,
+  "ip": 78.0,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 12,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Consolidación"
+ },
+ "26": {
+  "ic": 82.5,
+  "ip": 72.9,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 28,
+  "prio": "Prioridad 2 - Plan de fortalecimiento",
+  "interv": "Consolidación"
+ },
+ "30": {
+  "ic": 82.5,
+  "ip": 73.9,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 22,
+  "prio": "Prioridad 2 - Plan de fortalecimiento",
+  "interv": "Consolidación"
+ },
+ "36": {
+  "ic": 82.5,
+  "ip": 73.9,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 23,
+  "prio": "Prioridad 2 - Plan de fortalecimiento",
+  "interv": "Consolidación"
+ },
+ "38": {
+  "ic": 80.0,
+  "ip": 77.2,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 14,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Consolidación"
+ },
+ "40": {
+  "ic": 82.5,
+  "ip": 73.9,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 24,
+  "prio": "Prioridad 2 - Plan de fortalecimiento",
+  "interv": "Consolidación"
+ },
+ "43": {
+  "ic": 82.5,
+  "ip": 65.2,
+  "pot": 2,
+  "uso": "BAJO",
+  "rank": 32,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Consolidación"
+ },
+ "45": {
+  "ic": 82.5,
+  "ip": 60.6,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 44,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Consolidación"
+ },
+ "57": {
+  "ic": 82.5,
+  "ip": 73.9,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 25,
+  "prio": "Prioridad 2 - Plan de fortalecimiento",
+  "interv": "Consolidación"
+ },
+ "61": {
+  "ic": 82.5,
+  "ip": 71.1,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 30,
+  "prio": "Prioridad 2 - Plan de fortalecimiento",
+  "interv": "Consolidación"
+ },
+ "63": {
+  "ic": 82.5,
+  "ip": 73.9,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 26,
+  "prio": "Prioridad 2 - Plan de fortalecimiento",
+  "interv": "Consolidación"
+ },
+ "106": {
+  "ic": 72.5,
+  "ip": 75.9,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 17,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "122": {
+  "ic": 72.5,
+  "ip": 62.6,
+  "pot": 2,
+  "uso": "BAJO",
+  "rank": 34,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "124": {
+  "ic": 82.5,
+  "ip": 59.6,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 47,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Consolidación"
+ },
+ "127": {
+  "ic": 80.0,
+  "ip": 63.9,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 33,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Consolidación"
+ },
+ "130": {
+  "ic": 72.5,
+  "ip": 62.6,
+  "pot": 2,
+  "uso": "BAJO",
+  "rank": 35,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "140": {
+  "ic": 72.5,
+  "ip": 62.6,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 36,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "146": {
+  "ic": 72.5,
+  "ip": 75.9,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 18,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "147": {
+  "ic": 72.5,
+  "ip": 75.9,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 19,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "153": {
+  "ic": 72.5,
+  "ip": 60.6,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 45,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "159": {
+  "ic": 72.5,
+  "ip": 65.4,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 31,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "163": {
+  "ic": 68.8,
+  "ip": 76.6,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 15,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "168": {
+  "ic": 72.5,
+  "ip": 62.6,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 37,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "174": {
+  "ic": 82.5,
+  "ip": 73.9,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 27,
+  "prio": "Prioridad 2 - Plan de fortalecimiento",
+  "interv": "Consolidación"
+ },
+ "194": {
+  "ic": 72.5,
+  "ip": 61.6,
+  "pot": 2,
+  "uso": "ALTO",
+  "rank": 41,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Proyecto estratégico"
+ },
+ "220": {
+  "ic": 72.5,
+  "ip": 60.6,
+  "pot": 2,
+  "uso": "BAJO",
+  "rank": 46,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "223": {
+  "ic": 72.5,
+  "ip": 62.6,
+  "pot": 2,
+  "uso": "MEDIO",
+  "rank": 38,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "261": {
+  "ic": 72.5,
+  "ip": 62.6,
+  "pot": 2,
+  "uso": "ALTO",
+  "rank": 39,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "263": {
+  "ic": 72.5,
+  "ip": 62.6,
+  "pot": 2,
+  "uso": "ALTO",
+  "rank": 40,
+  "prio": "Prioridad 3 - Mejora incremental",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "271": {
+  "ic": 76.2,
+  "ip": 79.8,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 5,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "274": {
+  "ic": 85.0,
+  "ip": 76.2,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 16,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Consolidación"
+ },
+ "277": {
+  "ic": 82.5,
+  "ip": 78.5,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 9,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Consolidación"
+ },
+ "289": {
+  "ic": 82.5,
+  "ip": 78.5,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 10,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Consolidación"
+ },
+ "290": {
+  "ic": 68.8,
+  "ip": 81.2,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 1,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "301": {
+  "ic": 72.5,
+  "ip": 75.9,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 20,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "305": {
+  "ic": 72.5,
+  "ip": 80.5,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 3,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "311": {
+  "ic": 82.5,
+  "ip": 78.5,
+  "pot": 3,
+  "uso": "ALTO",
+  "rank": 11,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Consolidación"
+ },
+ "314": {
+  "ic": 68.8,
+  "ip": 81.2,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 2,
+  "prio": "Prioridad 1 - Intervención inmediata",
+  "interv": "Quick win - fortalecer primero"
+ },
+ "315": {
+  "ic": 82.5,
+  "ip": 72.9,
+  "pot": 3,
+  "uso": "MEDIO",
+  "rank": 29,
+  "prio": "Prioridad 2 - Plan de fortalecimiento",
+  "interv": "Consolidación"
+ }
+}
