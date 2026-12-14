@@ -1,6 +1,13 @@
 # Metodología aplicada al diligenciamiento
 
-Instrumento: `matriz/2026_09_22_inventario_registros_administrativos_misionales.xlsx`
+Instrumentos:
+
+- `2026 09 22 Inventario de registros administrativos misionales.xlsx` — **libro diligenciado**. Conserva la hoja
+  institucional de inventario (con las columnas C18-C40 completadas) y añade las hojas `Diagnóstico RA (DANE)` y
+  `Plan de fortalecimiento RA`.
+- `matriz/2026_09_22_inventario_registros_administrativos_misionales.xlsx` — matriz metodológica de trabajo
+  (8 hojas: instrucciones, inventario, condiciones, calidad, priorización, plan, resumen y diccionario). Es el
+  andamiaje de cálculo; **no es el entregable**.
 
 Este documento explica **cómo** se traduce la Metodología de Diagnóstico de los Registros
 Administrativos del DANE (DIRPEN, julio de 2018) al libro Excel, de modo que cada celda
@@ -11,15 +18,16 @@ auditoría del Sistema Estadístico Nacional (SEN).
 
 ## 1. Correspondencia etapa metodológica ↔ hoja del libro
 
-| Etapa DANE | Actividades de la metodología | Hoja del libro |
+| Etapa DANE | Actividades de la metodología | Hoja del libro diligenciado |
 |---|---|---|
-| **1. Identificación de necesidades** | Establecer la necesidad de información, determinar el registro que la suple, contactar al responsable, elaborar plan de trabajo y acopiar evidencias (Anexo A) | `1_Inventario` |
-| **2. Caracterización del registro** | Características técnicas (Anexo C, 60 preguntas), ficha de revisión de calidad de la base de datos, verificación de utilidad estadística y consolidación de fortalezas y oportunidades de mejora | `2_Condiciones`, `3_Calidad` |
-| **3. Conclusiones y recomendaciones** | Informe de diagnóstico, socialización, plan de mejoramiento y seguimiento | `4_Priorizacion`, `5_Plan_Mejora`, `6_Resumen` |
+| **1. Identificación de necesidades** | Establecer la necesidad de información, determinar el registro que la suple, contactar al responsable, elaborar plan de trabajo y acopiar evidencias (Anexo A) | `Inventario inicial RA` |
+| **2. Caracterización del registro** | Características técnicas (Anexo C, 60 preguntas), ficha de revisión de calidad de la base de datos, verificación de utilidad estadística y consolidación de fortalezas y oportunidades de mejora | `Diagnóstico RA (DANE)` |
+| **3. Conclusiones y recomendaciones** | Informe de diagnóstico, socialización, plan de mejoramiento y seguimiento | `Diagnóstico RA (DANE)` (ranking e intervención) y `Plan de fortalecimiento RA` |
 
-El libro añade `0_Instrucciones` (reglas de diligenciamiento y escalas) y `7_Diccionario`
-(definición, dominio y fuente de verificación de cada campo), que no sustituyen los formatos
-del DANE sino que los operacionalizan en una sola matriz auditable.
+La hoja `Instructivo` del libro de origen conserva las reglas de diligenciamiento y escalas de la
+entidad; no se modificó. Las definiciones, dominios y fuentes de verificación de cada campo siguen
+disponibles en `7_Diccionario` de la matriz de trabajo. Ninguno de estos apoyos sustituye los
+formatos del DANE: los operacionalizan en una sola matriz auditable.
 
 ---
 
